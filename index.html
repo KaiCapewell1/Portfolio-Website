@@ -15,9 +15,9 @@
 
     <body>
         <!-- Navigation -->
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand fw-bold" href="#">Kai Capewell</a>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#intro">Kai Capewell</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -25,7 +25,7 @@
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            <a class="nav-link active" aria-current="page" href="#intro">Home</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#projects">Projects</a>
@@ -34,16 +34,16 @@
                             <a class="nav-link" href="#contact">Contact Me</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="static/Images/kaicapwell.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+                            <a class="nav-link" href="static/Images/KaicapewellCV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="https://Netzilla.kicruft.online" target="_blank" rel="noopener noreferrer">Netzilla</a>
+                            <a class="nav-link" href="https://netzilla.kicruft.online" target="_blank" rel="noopener noreferrer">Netzilla</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="https://tlol.kicruft.online" target="_blank" rel="noopener noreferrer">The Legend of Lonk</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#tha">The Haunted Ascension</a>
+                            <a class="nav-link" href="https://tha.kicruft.online" target="_blank" rel="noopener noreferrer">The Haunted Ascension</a>
                         </li>
                     </ul>
                 </div>
@@ -51,7 +51,7 @@
         </nav>
 
         <!-- Intro Section -->
-        <section class="intro-section container my-5">
+        <section id="intro" class="intro-section container my-5">
             <div class="row align-items-center">
                 <div class="col-lg-7 text-content">
                     <h1 class="display-4 fw-bold mb-3">Overview</h1>
@@ -64,7 +64,7 @@
                     </p>
                     <div class="mt-4">
                         <a href="https://github.com/KaiCapewell1" class="btn btn-dark me-2" target="_blank" rel="noopener noreferrer">Visit My GitHub</a>
-                        <a href="static/Images/kaicapwell.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">View My CV</a>
+                        <a href="static/Images/KaicapewellCV.pdf" class="btn btn-light" target="_blank" rel="noopener noreferrer">View My CV</a>
                     </div>
                 </div>
 
@@ -74,6 +74,80 @@
                         <img class="image img-fluid" src="static/Images/1718324043059-removebg-preview.png" alt="Kai Capewell Portfolio Picture">
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container my-5">
+            <h2 class="section-title">Projects</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-lg-4">
+                    <a class="project-card" href="https://github.com/KaiCapewell1/Netzilla" target="_blank" rel="noopener noreferrer">
+                        <img src="static/Images/projects/netzilla.png" alt="Netzilla screenshot">
+                        <h3>Netzilla</h3>
+                    </a>
+                    <p class="project-info"><span>HTML, CSS, JavaScript.</span> A place to see every Godzilla film, with trailers and posters. Taught me how to work with APIs and run tasks concurrently.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="project-card" href="https://github.com/KaiCapewell1/The-Legend-of-Lonk" target="_blank" rel="noopener noreferrer">
+                        <img src="static/Images/projects/lonk.png" alt="The Legend of Lonk screenshot">
+                        <h3>The Legend of Lonk</h3>
+                    </a>
+                    <p class="project-info"><span>Unity, C#.</span> My first full game. Gave me a general insight into game development and how all the parts of a game work together.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="project-card" href="https://github.com/KaiCapewell1" target="_blank" rel="noopener noreferrer">
+                        <img src="static/Images/projects/tha.png" alt="The Haunted Ascension screenshot">
+                        <h3>The Haunted Ascension</h3>
+                    </a>
+                    <p class="project-info"><span>Unity, C#. Solo.</span> A much more in-depth game than Lonk with enemy AI, dodging, save states and UI elements, showing my progression.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="project-card" href="https://github.com/KaiCapewell1/A-Currency-Converter" target="_blank" rel="noopener noreferrer">
+                        <img src="static/Images/projects/currency-converter.png" alt="Currency Converter code screenshot">
+                        <h3>Currency Converter</h3>
+                    </a>
+                    <p class="project-info">A program for converting amounts between different currencies.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <a class="project-card" href="https://github.com/KaiCapewell1/User-Data-Compare-Software" target="_blank" rel="noopener noreferrer">
+                        <img src="static/Images/projects/user-data-compare.png" alt="User Data Compare Software code screenshot">
+                        <h3>User Data Compare Software</h3>
+                    </a>
+                    <p class="project-info">Software for comparing sets of user data.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular Section -->
+        <section id="extracurricular" class="projects-section container my-5">
+            <h2 class="section-title">Extracurricular</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="info-card">
+                        <h3>CS50x</h3>
+                        <p>Introduction to Computer Science, Harvard University</p>
+                        <p class="muted">Completed August 2025</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="info-card">
+                        <h3>CS50P</h3>
+                        <p>Introduction to Programming with Python, Harvard University</p>
+                        <p class="muted">Completed July 2025</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="projects-section container my-5">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kaijcapewell@gmail.com" target="_blank" rel="noopener noreferrer">Email: kaijcapewell@gmail.com</a>
+                <a href="tel:+447828233585">Phone: 07828 233585</a>
+                <a href="https://github.com/KaiCapewell1" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/kaijcapewell/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
         </section>
 

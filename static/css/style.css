@@ -23,7 +23,7 @@ body {
 /* Navbar */
 .navbar {
     background-color: transparent !important;
-    padding: 1.25rem 3rem;
+    padding: 1.25rem 0;
 }
 
 .navbar-brand {
@@ -80,57 +80,186 @@ body {
     position: relative;
     width: 100%;
     max-width: 420px;
+    aspect-ratio: 1 / 1;
     margin: 0 auto;
+    filter: drop-shadow(0 0 22px var(--accent-glow));
+}
+
+/* The blue hexagon and the photo use the exact same box and shape,
+   so the edges of the photo line up with the hexagon */
+.hexagon,
+.image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    clip-path: polygon(
+        25% 6.7%, 75% 6.7%,
+        100% 50%, 75% 93.3%,
+        25% 93.3%, 0% 50%
+    );
 }
 
 .hexagon {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    transform: translate(-50%, -50%);
     background: linear-gradient(
-        135deg, 
-        #82d4ff 0%, 
-        #3c96e0 50%, 
+        135deg,
+        #82d4ff 0%,
+        #3c96e0 50%,
         #1a5a90 100%
-    );
-    box-shadow: 
-        0 0 25px var(--accent-glow),
-        0 0 50px rgba(116, 196, 250, 0.2);
-    clip-path: polygon(
-        25% 6.7%, 75% 6.7%, 
-        100% 50%, 75% 93.3%, 
-        25% 93.3%, 0% 50%
     );
     z-index: 1;
 }
 
 .image {
-    position: relative;
     z-index: 2;
-    width: 90%;
-    height: auto;
-    display: block;
-    margin: 0 auto;
     object-fit: cover;
-    clip-path: polygon(
-        25% 6.7%, 75% 6.7%, 
-        100% 50%, 75% 93.3%, 
-        25% 93.3%, 0% 50%
-    );
-    transform: translateY(4%);
+    display: block;
 }
 
 /* Responsive Adjustments for Mobile & Tablets */
 @media (max-width: 991.98px) {
     .navbar {
-        padding: 1rem 1.5rem;
+        padding: 1rem 0;
     }
 
     .image-wrapper {
         max-width: 320px;
         margin-top: 3rem;
     }
+}
+
+/* Projects, Extracurricular & Contact Sections */
+html {
+    scroll-behavior: smooth;
+}
+
+.projects-section {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+}
+
+.section-title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: #ffffff;
+    margin-bottom: 3rem;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 5px;
+    margin: 0.6rem auto 0;
+    border-radius: 3px;
+    background: var(--accent-blue);
+}
+
+.project-card {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #0a0f33;
+    border: 1px solid rgba(130, 212, 255, 0.15);
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.project-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0) 45%);
+}
+
+.project-card h3 {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 1rem;
+    z-index: 1;
+    margin: 0;
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px var(--accent-glow);
+}
+
+.project-info {
+    margin-top: 0.8rem;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+}
+
+.project-info span {
+    color: var(--accent-blue);
+    font-weight: 500;
+}
+
+.info-card {
+    height: 100%;
+    padding: 1.5rem;
+    border-radius: 16px;
+    background: #0a0f33;
+    border: 1px solid rgba(130, 212, 255, 0.15);
+    text-align: center;
+}
+
+.info-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+}
+
+.info-card p {
+    margin: 0.3rem 0 0;
+    color: var(--text-primary);
+}
+
+.info-card .muted {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding-bottom: 3rem;
+}
+
+.contact-links a {
+    color: var(--nav-link);
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border: 1px solid rgba(130, 212, 255, 0.3);
+    border-radius: 999px;
+    transition: color 0.25s, border-color 0.25s;
+}
+
+.contact-links a:hover {
+    color: var(--accent-blue);
+    border-color: var(--accent-blue);
+}
+
+/* Make the status line readable (Bootstrap's text-muted was too dark) */
+.text-content .text-muted {
+    color: var(--text-muted) !important;
 }
